@@ -3,14 +3,22 @@ I am 21 year old who enjoys figuring out how systems work and how they break. Th
 
 # Structure
 - [Projects](#projects)
+- [Event-Participation](#Event-Participation)
 - [Featured](#featured)
 - [Profiles](#profiles)
 - [Skills](#skills)
 - [Stuff-Simplified](#stuff-Simplified)
+
  
 
 # Projects
 - passive fingerprinting tool : [Link](https://github.com/anjalimaroo/techvuln)
+
+
+# Event Participation
+| Event | Team | Rank | Score |
+|---|---|---:|---:|
+| picoCTF 2026 (Mar 9 – Mar 20, 2026) | Individual | #3,254 | 600 |
 
 
 # FEATURED
