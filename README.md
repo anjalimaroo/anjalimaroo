@@ -1,5 +1,5 @@
 # About Me
-I am 21 year old who enjoys figuring out how systems work and how they break. This repository is a collection of notes, write-ups, and small tools. It reflects my learning journey in the field of cyber security
+I am a 21 year old who enjoys figuring out how systems work and how they break. This repository is a collection of notes, write-ups, and small tools. It reflects my learning journey in the field of cyber security
 
 # Structure
 - [Projects](#projects)
