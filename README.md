@@ -3,11 +3,27 @@ This repository serves as a technical portfolio documenting my journey in Vulner
 
 
 # Structure
+-[Projects](#projects)
+- [Featured](#featured)
 - [Profiles](#profiles)
 - [Skills](#skills)
-- [Featured](#featured)
 - [Stuff-Simplified](#stuff-Simplified)
- <!-- -[Projects](#projects) -->
+ 
+
+# Projects
+- passive fingerprinting tool : [link](https://github.com/anjalimaroo/techvuln)
+
+
+# FEATURED
+### CTF-writeups
+  1. TryHackMe
+     - Bounty Hacker [Read here](https://medium.com/@anjalcy/bounty-hacker-9c2cfc079931)
+     - Dev Diaries [Read here](https://medium.com/@anjalcy/dev-diaries-cf5695fffe72)
+     - Brute It [Read here](https://medium.com/@anjalcy/brute-it-writeup-c0c111037e5c)
+2. Hack The Box 
+     - Challenges [Read here](https://www.notion.so/HTB-challenges-32fcf3d807e080269fb9e9fbd04c48b1)
+3. picoCTF 
+     - Challenges Write-up [read here](https://simplify-it.notion.site/PicoCTF-challenges-writeup-338cf3d807e08000a78ad3e20d0bf308) 
 
 
 # Profiles
@@ -24,16 +40,6 @@ This repository serves as a technical portfolio documenting my journey in Vulner
 - ***General skills*** : HTML, CSS, JS, PHP, Go, Bash Scripting
 
 
-# FEATURED
-### CTF-writeups
-  1. TryHackMe
-     - Bounty Hacker [Read here](https://medium.com/@anjalcy/bounty-hacker-9c2cfc079931)
-     - Dev Diaries [Read here](https://medium.com/@anjalcy/dev-diaries-cf5695fffe72)
-     - Brute It [Read here](https://medium.com/@anjalcy/brute-it-writeup-c0c111037e5c)
-2. Hack The Box 
-     - Challenges [Read here](https://www.notion.so/HTB-challenges-32fcf3d807e080269fb9e9fbd04c48b1)
-3. picoCTF 
-     - Challenges Write-up [read here](https://simplify-it.notion.site/PicoCTF-challenges-writeup-338cf3d807e08000a78ad3e20d0bf308) 
      
 
 # Notes
