@@ -3,7 +3,7 @@ This repository serves as a technical portfolio documenting my journey in Vulner
 
 
 # Structure
--[Projects](#projects)
+- [Projects](#projects)
 - [Featured](#featured)
 - [Profiles](#profiles)
 - [Skills](#skills)
@@ -11,7 +11,7 @@ This repository serves as a technical portfolio documenting my journey in Vulner
  
 
 # Projects
-- passive fingerprinting tool : [link](https://github.com/anjalimaroo/techvuln)
+- passive fingerprinting tool : [Link](https://github.com/anjalimaroo/techvuln)
 
 
 # FEATURED
