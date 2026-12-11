@@ -3,8 +3,8 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 
 # Structure
 - [Projects](#projects)
-- [Event-Participation](#Event-Participation)
-- [Featured](#featured)
+- [CTF-Participation](#CTF-Participation)
+- [CTF-Blogs](#CTF-Blogs)
 - [Profiles](#profiles)
 - [Skills](#skills)
 - [Stuff-Simplified](#stuff-Simplified)
@@ -15,15 +15,14 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 - passive fingerprinting tool : [Link](https://github.com/anjalimaroo/techvuln)
 
 
-# Event Participation
+# CTF Participation
 | Event | Team | Rank | Score |
-|---|---|---:|---:|
+|---|---|---|---|
 | picoCTF 2026 (Mar 9 – Mar 20, 2026) | Individual | 3,254 ( out of 8,747) | 600 |
 
 
-# FEATURED
-### CTF-writeups
-  1. TryHackMe
+# CTF-Blogs
+1. TryHackMe
      - Bounty Hacker [Read here](https://medium.com/@anjalcy/bounty-hacker-9c2cfc079931)
      - Dev Diaries [Read here](https://medium.com/@anjalcy/dev-diaries-cf5695fffe72)
      - Brute It [Read here](https://medium.com/@anjalcy/brute-it-writeup-c0c111037e5c)
