@@ -18,7 +18,7 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 # Event Participation
 | Event | Team | Rank | Score |
 |---|---|---:|---:|
-| picoCTF 2026 (Mar 9 – Mar 20, 2026) | Individual | #3,254 | 600 |
+| picoCTF 2026 (Mar 9 – Mar 20, 2026) | Individual | 3,254 ( out of 8,747) | 600 |
 
 
 # FEATURED
