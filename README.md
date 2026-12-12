@@ -7,7 +7,7 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 - [CTF-Blogs](#CTF-Blogs)
 - [Profiles](#profiles)
 - [Skills](#skills)
-- [Stuff-Simplified](#stuff-Simplified)
+- [Notes](#Notes)
 
  
 
@@ -33,22 +33,23 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 
 
 # Profiles
-- **TryHackMe** : Ranked in top 4% (93638) [link](https://tryhackme.com/p/anjalicy)
-- **CyLab (earlier picoCTF)** : 62 Easy, 6 Medium Challenges Solved [link](https://learn.cylabacademy.org/users/anjalimaroo)
+- **TryHackMe** : Ranked in top 4% (93638) [link](https://tryhackme.com/p/manjali)
+- **CyLab (earlier picoCTF)** : 62 Easy, 6 Medium Challenges Solved [link](https://learn.cylabacademy.org/users/manjali)
+<!--[- **HackTheBox** : [link](https://profile.hackthebox.com/profile/01a26bf5-33aa-7926-b7ca-05bdd1929534)]--> 
 
 
 # Skills
 - ***Network Scanning & Enumeration*** : Nmap, 
 - ***Brute Force & Cracking*** : Hydra, Hashcat (password attacks & hash analysis)
 - ***Web Security Testing*** : Burp Suite, OpenVAS
-- ***Digital Forensics*** : System Log Analysis, Autopsy
+- ***Digital Forensics*** : System Log Analysis, Autopsy(Filesystem artifact extraction) 
 - ***Programming*** : Python, C, C++, Java
 - ***General skills*** : HTML, CSS, JS, PHP, Go, Bash Scripting
 
 
      
 
-# Stuff Simplified
+# Notes
 - Operating systems:
   - Linux [Read here](https://www.notion.so/Linux-32dcf3d807e0800bbad8fff743523b0c)
 - Tools:
