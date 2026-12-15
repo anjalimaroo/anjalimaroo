@@ -37,8 +37,8 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
         - **Solution Writeup:** [How to Fix VirtualBox USB Passthrough Issues on Windows](https://medium.com/@beanjali/how-to-fix-virtualbox-usb-passthrough-issues-on-windows-verr-pdm-no-usb-ports-error-ba6de368f07d)
 
 # Profiles
-- **TryHackMe** : Ranked in top 4% (93638) [link](https://tryhackme.com/p/manjali)
-- **CyLab (earlier picoCTF)** : 62 Easy, 6 Medium Challenges Solved [link](https://learn.cylabacademy.org/users/manjali)
+- **TryHackMe** : Ranked in top 4% (93638) [link](https://tryhackme.com/p/beanjali)
+- **CyLab (earlier picoCTF)** : 62 Easy, 6 Medium Challenges Solved [link](https://learn.cylabacademy.org/users/beanjali)
 <!--[- **HackTheBox** : [link](https://profile.hackthebox.com/profile/01a26bf5-33aa-7926-b7ca-05bdd1929534)]--> 
 
 
