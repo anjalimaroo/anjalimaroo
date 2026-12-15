@@ -28,7 +28,9 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
      - Brute It [Read here](https://medium.com/@anjalcy/brute-it-writeup-c0c111037e5c)
      - CyberChef : [Read here](https://beanjali.ghost.io/cyberchef-writeup/)
 2. Hack The Box 
-     - Challenges [Read here](https://www.notion.so/HTB-challenges-32fcf3d807e080269fb9e9fbd04c48b1)
+     - Challenges
+       - SpookyPass [read here](https://beanjali.medium.com/spookypass-5c3dc98afe7a)
+       - 
 3. picoCTF 
      - Challenges Write-up [read here](https://simplify-it.notion.site/PicoCTF-challenges-writeup-338cf3d807e08000a78ad3e20d0bf308)
 4. General
