@@ -6,8 +6,6 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 - [CTF-Participation](#CTF-Participation)
 - [Blogs](#Blogs)
 - [Profiles](#profiles)
-- [Skills](#skills)
-- [Notes](#Notes)
 
  
 
@@ -45,15 +43,4 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 # Profiles
 - **TryHackMe** : Ranked in top 4% (93638) [link](https://tryhackme.com/p/beanjali)
 - **CyLab (earlier picoCTF)** : 62 Easy, 6 Medium Challenges Solved [link](https://learn.cylabacademy.org/users/beanjali)
-<!--[- **HackTheBox** : [link](https://profile.hackthebox.com/profile/01a26bf5-33aa-7926-b7ca-05bdd1929534)]--> 
-
-<!--
-
-# Skills
-- ***Network Scanning & Enumeration*** : Nmap
-- ***Brute Force & Cracking*** : Hydra, Hashcat (password attacks & hash analysis)
-- ***Web Security Testing*** : Burp Suite, OpenVAS
-- ***Digital Forensics*** : System Log Analysis, Autopsy(Filesystem artifact extraction) 
-- ***Programming*** : Python, C, C++, Java
-- ***General skills*** : HTML, CSS, JS, PHP, Go, Bash Scripting
--->
+- **HackTheBox** : [link](https://profile.hackthebox.com/profile/01a26bf5-33aa-7926-b7ca-05bdd1929534)]
