@@ -19,8 +19,8 @@
 
 ### CTF 
  - TryHackMe
-     - Bounty Hacker [Read here](https://medium.com/@anjalcy/bounty-hacker-9c2cfc079931)
-     - Dev Diaries [Read here](https://medium.com/@anjalcy/dev-diaries-cf5695fffe72)
+     - Bounty Hacker [Read here](https://github.com/anjalimaroo/CTF_writeups/blob/main/BountyHacker.md)
+     - Dev Diaries [Read here](https://github.com/anjalimaroo/CTF_writeups/blob/main/DevDiaries.md)
      - Brute It [Read here](https://medium.com/@anjalcy/brute-it-writeup-c0c111037e5c)
 - Hack The Box 
      - Challenges
