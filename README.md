@@ -21,7 +21,7 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 | picoCTF 2026 (Mar 9 – Mar 20, 2026) | Individual | 3,254 ( out of 8,747) | 600 |
 
 
-# Wtieups
+# Writeups
 
 ### CTF 
  - TryHackMe
