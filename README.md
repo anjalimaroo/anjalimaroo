@@ -1,13 +1,9 @@
-# About Me
-I am a 21 year old who enjoys figuring out how systems work and how they break. This repository is a collection of notes, write-ups, and small tools. It reflects my learning journey in the field of cyber security
-
 # Structure
 - [Projects](#projects)
 - [CTF-Participation](#CTF-Participation)
 - [Blogs](#Blogs)
 - [Profiles](#profiles)
 
- 
 
 # Projects
 - passive fingerprinting tool : [Link](https://github.com/anjalimaroo/techvuln)
@@ -43,4 +39,4 @@ I am a 21 year old who enjoys figuring out how systems work and how they break. 
 # Profiles
 - **TryHackMe** : Ranked in top 4% (93638) [link](https://tryhackme.com/p/beanjali)
 - **CyLab (earlier picoCTF)** : 62 Easy, 6 Medium Challenges Solved [link](https://learn.cylabacademy.org/users/beanjali)
-- **HackTheBox** : [link](https://profile.hackthebox.com/profile/01a26bf5-33aa-7926-b7ca-05bdd1929534)]
+- **HackTheBox** : [link](https://profile.hackthebox.com/profile/01a27ac0-cdea-788f-8aa0-3908e87bfc3d)
