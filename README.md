@@ -39,6 +39,6 @@
    - **Solution Writeup:** [Read here](https://medium.com/@beanjali/how-to-fix-virtualbox-usb-passthrough-issues-on-windows-verr-pdm-no-usb-ports-error-ba6de368f07d)
 
 # Profiles
-- **TryHackMe** : Ranked in top 4% (93638) [Visit my profile here](https://tryhackme.com/p/beanjali)
+- **TryHackMe** : Ranked in top 4% (91820) [Visit my profile here](https://tryhackme.com/p/beanjali)
 - **CyLab (earlier picoCTF)** : 62 Easy, 6 Medium Challenges Solved [Visit my profile here](https://learn.cylabacademy.org/users/beanjali)
 - **HackTheBox** : Currently learning reverse engineering [Visit my profile here](https://profile.hackthebox.com/profile/01a27ac0-cdea-788f-8aa0-3908e87bfc3d)
