@@ -1,9 +1,7 @@
 # Structure
 - [Projects](#projects)
 - [CTF-Participation](#CTF-Participation)
-- [CTF](###CTF)
-- [Tools](###Tools)
-- [General](###General)
+- [Writeups](#Writeups)
 - [My Profiles](#profiles)
 
 
