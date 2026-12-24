@@ -43,4 +43,4 @@
 # Profiles
 - **TryHackMe** : Ranked in top 3% [Visit my profile here](https://tryhackme.com/p/beanjali)
 - **CyLab (earlier picoCTF)** : 62 Easy, 6 Medium Challenges Solved [Visit my profile here](https://learn.cylabacademy.org/users/beanjali)
-- **HackTheBox** : Currently learning reverse engineering [Visit my profile here](https://profile.hackthebox.com/profile/01a27ac0-cdea-788f-8aa0-3908e87bfc3d) and [her](https://app.hackthebox.com/public/users/4345261)
+- **HackTheBox** : Currently learning reverse engineering [Visit my profile here](https://profile.hackthebox.com/profile/01a27ac0-cdea-788f-8aa0-3908e87bfc3d) and [here](https://app.hackthebox.com/public/users/4345261)
